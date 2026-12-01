@@ -1,0 +1,5 @@
+# Mio水汪汪 is a static single-file PWA (index.html + manifest.json + sw.js + icons).
+# There is no framework, package manager or build step: the repository root is the site.
+[build]
+  command = ""
+  publish = "."
